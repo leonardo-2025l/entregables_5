@@ -1,0 +1,22 @@
+CREATE TABLE 'estudiantes'(
+    'id' BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    'nombre' VARCHER(255) NOT NULL,
+    'edad'  INT NOT NULL,
+    'ciudad' VARCHER(255) NOT NULL
+; 
+INSERT INTO estudiantes ( nombre, edad , ciudad) VALUES
+('Ana Gomez', 19, 'valledupar'),
+('Luis Martinez', 22, 'valledupar'),
+('Carlos perez', 21, 'Bucaramanga'),
+('Maria Rodriguez', 18, 'Valledupar'),
+('Sofia perez', 23, 'Bogota!');
+--filtrar estudiantes pr ciudad (ej. valledupar)
+SELECT *FORM estudiantes
+WHE LOWER(ciudad = 'valledupar';
+---consultar estudiantes mayores de 20 años
+SELECT *FORM estudiantes
+WHERE edad > 20;
+---(Ocional) contar cuantos estudiantes hay por 
+SELECT ciudad, COUNT(*) As total
+FROM estudiantes
+GROUP BY ciudad;

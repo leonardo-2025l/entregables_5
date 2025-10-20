@@ -1,0 +1,24 @@
+#lista de Nombre de estudiante
+estudiante=["Ana", "Luis", "Carlos", "Maria"]
+print("lista de estudiante: ")
+for nombre in estudiante:
+    print(nombre)
+#Diccionario de informacion de contacto
+contacto={
+    "nombre": "juan perez",
+    "correo": "juanperez@gmail.com"
+}
+print("\ninformacion de contacto:")
+for clave, valor in contacto.items():
+    print(f"{clave}:{valor}")
+#agregar
+opcion=input("\n ¿Quieres agregar a la lista (L) o actualizacior el Diccionario(D)?")
+if opcion.lower()=='1':
+    nuevo_estudiante=input=("ingeses el nombre del nuevo estudiante:")
+    estudiante.appednd(nuevo_estudiante)
+elif opcion.lower()=="d":
+    nuevo_correo=input("ingeses el nuevo correo:")
+    contacto["correo"]=nuevo_correo
+    print("diccinario actualizado:", contacto)
+else:
+    print("opcion no validad")
